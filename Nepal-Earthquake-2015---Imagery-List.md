@@ -4,8 +4,8 @@ Tracking overall view here: http://umap.openstreetmap.fr/en/map/hot-nepal-imager
 
 | ticket | featureId                        | acquisition   | source | cloudCover | legacyId         | status      | 
 |--------|----------------------------------|---------------|--------|------------|------------------|-------------| 
-|    [#9](https://github.com/hotosm/imagery-requests/issues/9)  |     28620a9046543b6af0ea3e3238587d87 | 2015-04-08 05:15:24   | WV02   | 0.113028   | 103001004052D800 | processed | 
-|    [#9](https://github.com/hotosm/imagery-requests/issues/)  |     08fa11f704e36f62ab73b4450ed0b6ed | 2015-04-08 05:15:06   | WV02   | 0    | 103001003FAA5F00 | processed | 
+|    [#9](https://github.com/hotosm/imagery-requests/issues/9)  |     28620a9046543b6af0ea3e3238587d87 | 2015-04-08 05:15:24   | WV02   | 0.075   | 103001004052D800 | processed | 
+|    [#9](https://github.com/hotosm/imagery-requests/issues/)  |     08fa11f704e36f62ab73b4450ed0b6ed | 2015-04-08 05:15:06   | WV02   | 0.00    | 103001003FAA5F00 | processed | 
 |    [#9](https://github.com/hotosm/imagery-requests/issues/)  | 21193a68e705043cd8abbb5f511cf583 | 4/8/15 5:15   | WV02   | 0          | 103001003FAA5F00 | in progress | 
 |        | 347f956c8265c7e9187651b0b131c240 | 2/21/15 5:14  | WV02   | 0.070997   | 103001003E1DCD00 |             | 
 |        | 9c601b4ad7ac13115b2ca0ab5317ea44 | 2/10/15 5:21  | WV02   | 0.044748   | 103001003D381400 |             | 
