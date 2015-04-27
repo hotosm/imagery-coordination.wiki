@@ -1,3 +1,5 @@
+Tracking overall view here: http://umap.openstreetmap.fr/en/map/hot-nepal-imagery-coord_37964#9/27.8318/85.2209
+
 | ticket | featureId                        | acquisition   | source | cloudCover | legacyId         | status      | 
 |--------|----------------------------------|---------------|--------|------------|------------------|-------------| 
 |    #9  | a419288b7940bb8a2a97a8961b15f7c9 | 4/8/15 5:16   | WV02   | 0.113028   | 103001003FC7DB00 | in progress | 
