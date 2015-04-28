@@ -1,5 +1,5 @@
 ###Legend
-(This was originally implemented during the Typhoon Haiyan response)
+(This was originally implemented during the Typhoon Ruby/Hagupit response)
 
 Blue: WishList
 
