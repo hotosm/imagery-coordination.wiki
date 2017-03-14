@@ -10,6 +10,6 @@ Meetings are public and open to anyone, join us on [![Join the chat at https://g
 [Chat LOG](https://gitter.im/hotosm/imagery-requests/archives/2017/02/13)  
 [Meeting agenda and notes](https://docs.google.com/document/d/1qRDXj3WziofQoPytSIpAxLxYzlGMuhR-ILvv4w4716M/edit?usp=sharing)
 
-**Monthly Meeting #3** - March 13, 2017
-[Chat LOG](https://gitter.im/hotosm/imagery-requests/archives/2017/03/13)
-[Meeting agenda and notes](https://docs.google.com/document/d/1HSObdExYyJK6A2bcyDrGd3hMm_9yGEVyT3vntM2HrZQ/edit?usp=sharing)
+**Monthly Meeting #3** - March 13, 2017  
+[Chat LOG](https://gitter.im/hotosm/imagery-requests/archives/2017/03/13)  
+[Meeting agenda and notes](https://docs.google.com/document/d/1HSObdExYyJK6A2bcyDrGd3hMm_9yGEVyT3vntM2HrZQ/edit?usp=sharing)  
